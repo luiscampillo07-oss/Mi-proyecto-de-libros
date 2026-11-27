@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmico · Mi cesta</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <a href="index.html" class="back-link">← Cosmico</a>
+        <h1 class="logo">Mi cesta</h1>
+        <p class="cart-count">2 artículos</p>
+    </header>
+
+    <main class="app-main">
+        <section class="book-list">
+            <h2 class="sr-only">Libros en la cesta</h2>
+
+            <article class="card">
+                <img src="img/71K1pnRz01L._AC_UF1000,1000_QL80_.jpg" alt="Portada de Wigetta en el planeta Mimisikú"
+                    class="card-img">
+                <div class="card-info">
+                    <h3 class="card-title"><a href="detalle.html">Wigetta en el planeta Mimisikú</a></h3>
+                    <p class="card-author">Willyrex y Vegetta777 · Tapa dura</p>
+                    <div class="cart-row">
+                        <div class="qty">
+                            <button type="button"
+                                aria-label="Quitar un ejemplar de Wigetta en el planeta Mimisikú">−</button>
+                            <span>1</span>
+                            <button type="button"
+                                aria-label="Añadir un ejemplar de Wigetta en el planeta Mimisikú">+</button>
+                        </div>
+                        <p class="card-price">14,00 €</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="img/71vaCidfo5L._AC_UF1000,1000_QL80_.jpg" alt="Portada de El imperio del silencio"
+                    class="card-img">
+                <div class="card-info">
+                    <h3 class="card-title"><a href="detalle.html">El imperio del silencio</a></h3>
+                    <p class="card-author">Christopher Ruocchio · Ebook</p>
+                    <div class="cart-row">
+                        <div class="qty">
+                            <button type="button" aria-label="Quitar un ejemplar de El imperio del silencio">−</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Añadir un ejemplar de El imperio del silencio">+</button>
+                        </div>
+                        <p class="card-price">19,99 €</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="summary">
+            <h2>Resumen</h2>
+            <dl>
+                <div>
+                    <dt>Subtotal</dt>
+                    <dd>33,99 €</dd>
+                </div>
+                <div>
+                    <dt>Envío</dt>
+                    <dd>Gratis</dd>
+                </div>
+                <div class="summary-total">
+                    <dt>Total</dt>
+                    <dd>33,99 €</dd>
+                </div>
+            </dl>
+            <button type="button" class="btn-primary">Tramitar pedido</button>
+        </section>
+    </main>
+
+    <nav class="app-nav" aria-label="Secciones de la app">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="explorar.html">Explorar</a></li>
+            <li><a href="carrito.html" aria-current="page">Cesta</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+        </ul>
+    </nav>
+</body>
+
+</html>
