@@ -14,8 +14,9 @@
 
 <body>
     <header class="app-header">
-        <button type="button" aria-label="Abrir menú"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button type="button" popovertarget="menu-drawer" aria-label="Abrir menú"><svg class="icon" aria-hidden="true"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
                 <line x1="4" x2="20" y1="6" y2="6"></line>
                 <line x1="4" x2="20" y1="12" y2="12"></line>
                 <line x1="4" x2="20" y1="18" y2="18"></line>
@@ -40,7 +41,8 @@
                     <h3 class="card-title"><a href="detalle.html">Wigetta en el planeta Mimisikú</a></h3>
                     <p class="card-author">Willyrex y Vegetta777</p>
                     <p class="card-price">14,00 €</p>
-                    <a href="carrito.html" class="btn-buy">Comprar</a>
+                    <button type="button" class="btn-buy" commandfor="modal-cesta" command="show-modal">Añadir a la
+                        cesta</button>
                 </div>
             </article>
 
@@ -52,7 +54,8 @@
                     <h3 class="card-title"><a href="detalle.html">El imperio del silencio</a></h3>
                     <p class="card-author">Christopher Ruocchio</p>
                     <p class="card-price">19,99 €</p>
-                    <a href="carrito.html" class="btn-buy">Comprar</a>
+                    <button type="button" class="btn-buy" commandfor="modal-cesta" command="show-modal">Añadir a la
+                        cesta</button>
                 </div>
             </article>
         </section>
@@ -66,6 +69,32 @@
             <li><a href="perfil.html">Perfil</a></li>
         </ul>
     </nav>
+
+    <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral">
+        <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+            </svg>
+        </button>
+        <p>Cosmico</p>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="explorar.html">Explorar</a></li>
+            <li><a href="carrito.html">Cesta</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+        </ul>
+    </aside>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+        <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+        <a href="carrito.html">Ir a la cesta</a>
+        <form method="dialog">
+            <button type="submit">Seguir comprando</button>
+        </form>
+    </dialog>
 </body>
 
 </html>
