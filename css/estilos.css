@@ -27,7 +27,7 @@ body {
     color: var(--text-main);
     font-family: var(--font-body);
     line-height: 1.5;
-    margin: 0 auto;
+    margin-inline: auto;
     max-width: 393px;
     min-height: 100dvh;
     padding-bottom: 90px;
@@ -45,6 +45,8 @@ button:focus-visible {
 }
 
 button[aria-label] {
+    min-width: 44px;
+    min-height: 44px;
     background: none;
     border: none;
     color: var(--text-main);
@@ -60,7 +62,6 @@ button[aria-label] {
     clip-path: inset(50%);
 }
 
-/* Cabecera */
 .app-header {
     display: flex;
     justify-content: space-between;
@@ -79,9 +80,13 @@ button[aria-label] {
         font-size: var(--text-xs);
         margin: 0;
     }
+
+    .back-link {
+        display: inline-block;
+        padding-block: 0.75rem;
+    }
 }
 
-/* Contenido */
 .app-main {
     padding: 16px;
     display: flex;
@@ -90,13 +95,9 @@ button[aria-label] {
 }
 
 .book-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-
     h2 {
         font-size: var(--text-xl);
-        margin: 0;
+        margin: 0 0 1rem;
     }
 }
 
@@ -104,7 +105,8 @@ article.card {
     background-color: var(--bg-card);
     border: 1px solid var(--border-subtle);
     border-radius: 12px;
-    padding: 12px;
+    padding: 1rem;
+    margin-block-end: 1rem;
     display: flex;
     gap: 12px;
     align-items: center;
@@ -155,6 +157,10 @@ article.card {
     }
 }
 
+article.card:last-child {
+    margin-block-end: 0;
+}
+
 h2+.card {
     border-top: 2px solid var(--brand);
 }
@@ -163,7 +169,22 @@ article.card:has(.badge:not(:empty)) {
     border-color: var(--brand);
 }
 
-/* Badges */
+.btn-buy {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    margin-block-start: 0.5rem;
+    background-color: var(--brand);
+    color: var(--text-main);
+    border-radius: 8px;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+        filter: brightness(1.1);
+    }
+}
+
 .badge {
     background-color: var(--brand);
     font-size: var(--text-xs);
@@ -176,7 +197,6 @@ article.card:has(.badge:not(:empty)) {
     }
 }
 
-/* Carrito */
 .cart-row {
     display: flex;
     justify-content: space-between;
@@ -191,8 +211,8 @@ article.card:has(.badge:not(:empty)) {
     font-size: var(--text-sm);
 
     button[aria-label] {
-        width: 32px;
-        height: 32px;
+        width: 44px;
+        height: 44px;
         padding: 0;
         border: 1px solid var(--border-subtle);
         border-radius: 8px;
@@ -252,7 +272,6 @@ article.card:has(.badge:not(:empty)) {
     cursor: pointer;
 }
 
-/* Barra inferior */
 .app-nav {
     position: fixed;
     bottom: 0;
@@ -262,7 +281,6 @@ article.card:has(.badge:not(:empty)) {
     max-width: 393px;
     background-color: var(--bg-card);
     border-top: 1px solid var(--border-subtle);
-    padding: 12px 0;
 
     ul {
         display: flex;
@@ -273,6 +291,8 @@ article.card:has(.badge:not(:empty)) {
     }
 
     a {
+        display: inline-block;
+        padding: 0.75rem 0.5rem;
         font-size: var(--text-xs);
         text-decoration: none;
 
