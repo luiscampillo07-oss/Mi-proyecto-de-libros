@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmico · Wigetta en el planeta Mimisikú</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <a href="index.html" class="back-link" aria-label="Volver al inicio">←</a>
+        <h1 class="logo">Detalle del libro</h1>
+    </header>
+
+    <main class="app-main book-detail">
+        <div class="book-cover-wrap">
+            <img src="img/71K1pnRz01L._AC_UF1000,1000_QL80_.jpg" alt="Portada de Wigetta en el planeta Mimisikú"
+                class="card-cover">
+            <span class="badge badge--featured">Más vendido</span>
+        </div>
+
+        <div class="book-info">
+            <h2>Wigetta en el planeta Mimisikú</h2>
+            <p class="book-author">Willyrex y Vegetta777</p>
+            <p class="book-price">14,00 €</p>
+            <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la
+                cesta</button>
+        </div>
+
+        <section class="book-synopsis">
+            <h2>Sinopsis</h2>
+            <p>Sinopsis de ejemplo: sustituye este texto por la sinopsis real de tu libro. Aquí va el primer párrafo,
+                cuya primera letra se muestra como capitular.</p>
+            <p>Segundo párrafo de ejemplo para comprobar que el texto fluye correctamente alrededor de la capitular
+                y que el ancho de lectura se mantiene cómodo.</p>
+        </section>
+
+        <section>
+            <h2>Ficha técnica</h2>
+            <ul class="book-specs">
+                <li>ISBN: 000-0000000000</li>
+                <li>Páginas: 000</li>
+                <li>Editorial: (completar)</li>
+                <li>Encuadernación: Tapa dura</li>
+            </ul>
+        </section>
+    </main>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+        <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+        <a href="carrito.html">Ir a la cesta</a>
+        <form method="dialog">
+            <button type="submit">Seguir comprando</button>
+        </form>
+    </dialog>
+</body>
+
+</html>
